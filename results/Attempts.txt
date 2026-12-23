@@ -1,0 +1,71 @@
+1.  batch_size=64, input_size=28, hidden_size=128, num_layers=2, num_classes=10, dropout=0.2, lr=0.0001, weight_decay=0.0001.
+    Число эпох: 20
+    Лучшая эпоха:
+    Эпоха 19/20 | Loss (train): 0.3174 | Accuracy (train): 0.8839 | Loss (validation): 0.3225 
+    | Accuracy (validation): 0.8850 | F1-score (validation): 0.8847
+2.  batch_size=64, input_size=28, hidden_size=128, num_layers=2, num_classes=10, dropout=0.2, lr=0.005, weight_decay=0.0001.
+    Число эпох: 20
+    Лучшая эпоха:
+    Эпоха 18/20 | Loss (train): 0.2869 | Accuracy (train): 0.8966 | Loss (validation): 0.2906 
+    | Accuracy (validation): 0.9000 | F1-score (validation): 0.8989
+
+
+Новые тесты:
+Число эпох - 30 (с запасом, т.к. есть early ending)
+Скорость обучения Learning Rate (lr) - 0.001
+
+Итоговый план перебора:
+batch_size (32, 64, 128)
+hidden_size (64, 128, 256)
+weight_decay (1e-5, 1e-4, 1e-3)
+num_layers (1, 2, 3)
+lr (0.0001, 0.001, 0.005)
+dropout (0.0, 0.3, 0.5)
+
+Прогон 1:
+batch_size=32, input_size=28, hidden_size=128, num_layers=2, num_classes=10, dropout=0.2, lr=0.005, weight_decay=0.0001.
+Лучшая эпоха:
+Эпоха 15/30 | Loss (train): 0.2237 | Accuracy (train): 0.9182 | Loss (validation): 0.2589 
+| Accuracy (validation): 0.9098 | F1-score (validation): 0.9107
+
+Прогон 2:
+batch_size=64, input_size=28, hidden_size=128, num_layers=2, num_classes=10, dropout=0.2, lr=0.0001, weight_decay=0.0001.    
+Лучшая эпоха:
+Эпоха 19/20 | Loss (train): 0.3174 | Accuracy (train): 0.8839 | Loss (validation): 0.3225 
+| Accuracy (validation): 0.8850 | F1-score (validation): 0.8847
+
+Прогон 3:
+batch_size=128, input_size=28, hidden_size=128, num_layers=2, num_classes=10, dropout=0.2, lr=0.0001, weight_decay=0.0001.
+Лучшая эпоха:
+Эпоха 22/30 | Loss (train): 0.1936 | Accuracy (train): 0.9275 | Loss (validation): 0.2555 
+| Accuracy (validation): 0.9112 | F1-score (validation): 0.9108
+
+Установим batch_size=128.
+Прогон 4:
+batch_size=128, input_size=28, hidden_size=64, num_layers=2, num_classes=10, dropout=0.2, lr=0.0001, weight_decay=0.0001.
+Лучшая эпоха:
+Эпоха 27/30 | Loss (train): 0.2191 | Accuracy (train): 0.9195 | Loss (validation): 0.2757 
+| Accuracy (validation): 0.9027 | F1-score (validation): 0.9033
+
+Прогон 5:
+batch_size=128, input_size=28, hidden_size=256, num_layers=2, num_classes=10, dropout=0.2, lr=0.0001, weight_decay=0.0001.
+Эпоха 25/30 | Loss (train): 0.1469 | Accuracy (train): 0.9457 | Loss (validation): 0.2695 
+| Accuracy (validation): 0.9135 | F1-score (validation): 0.9128
+
+Весомых результатов изменение hidden_size не дало, оставляем hidden_size=128
+Прогон 6:
+batch_size=128, input_size=28, hidden_size=256, num_layers=2, num_classes=10, dropout=0.2, lr=0.0001, weight_decay=0.0001.
+Эпоха 25/30 | Loss (train): 0.2794 | Accuracy (train): 0.8984 | Loss (validation): 0.2854 
+| Accuracy (validation): 0.8988 | F1-score (validation): 0.8983
+
+Прогон 7:
+batch_size=128, input_size=28, hidden_size=128, num_layers=2, num_classes=10, dropout=0.2, lr=0.0001, weight_decay=0.0005.
+Эпоха 22/30 | Loss (train): 0.2537 | Accuracy (train): 0.9059 | Loss (validation): 0.2675 
+| Accuracy (validation): 0.9036 | F1-score (validation): 0.9039
+
+Прогон 8:
+batch_size=128, input_size=28, hidden_size=128, num_layers=2, num_classes=10, dropout=0.2, lr=0.0001, weight_decay=0.00005.
+Эпоха 18/30 | Loss (train): 0.2023 | Accuracy (train): 0.9245 | Loss (validation): 0.2639 
+| Accuracy (validation): 0.9079 | F1-score (validation): 0.9081
+
+Прогон 9:

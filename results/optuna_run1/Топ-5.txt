@@ -1,0 +1,6 @@
+Топ-5 trials по val_loss:
+  Trial 22: val_loss=0.2557 | best_f1=0.9131490151329567 | params={'hidden_size': 256, 'num_layers': 3, 'dropout': 0.2, 'fc_hidden': 256, 'num_fc_layers': 0, 'batch_size': 32, 'lr': 0.0008288609605257764, 'weight_decay': 2.4343861834758524e-05}
+  Trial 12: val_loss=0.2602 | best_f1=0.9138739292645841 | params={'hidden_size': 256, 'num_layers': 1, 'dropout': 0.2, 'fc_hidden': 256, 'num_fc_layers': 0, 'batch_size': 32, 'lr': 0.0013220657010170995, 'weight_decay': 1.5737642300153352e-06}
+  Trial 10: val_loss=0.2619 | best_f1=0.9113530906735555 | params={'hidden_size': 256, 'num_layers': 2, 'dropout': 0.0, 'fc_hidden': 256, 'num_fc_layers': 0, 'batch_size': 32, 'lr': 0.0003788456928148976, 'weight_decay': 1.030764086691805e-06}
+  Trial 27: val_loss=0.2625 | best_f1=0.9137415703189686 | params={'hidden_size': 256, 'num_layers': 3, 'dropout': 0.2, 'fc_hidden': 256, 'num_fc_layers': 1, 'batch_size': 32, 'lr': 0.0005527368385065435, 'weight_decay': 5.617839797411559e-06}
+  Trial 23: val_loss=0.2627 | best_f1=0.909573072961348 | params={'hidden_size': 256, 'num_layers': 2, 'dropout': 0.0, 'fc_hidden': 256, 'num_fc_layers': 1, 'batch_size': 32, 'lr': 0.000589817313983451, 'weight_decay': 1.898730967390696e-06}

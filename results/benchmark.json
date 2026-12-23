@@ -1,0 +1,36 @@
+{
+  "fractions": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "batch_size": 32,
+  "n_full_train": 48000,
+  "results": [
+    {
+      "fraction": 0.25,
+      "n_objects": 12000,
+      "prep_time_sec": 0.06757260000449605,
+      "epoch_time_sec": 8.966792200000782,
+      "peak_ram_bytes": 618770432
+    },
+    {
+      "fraction": 0.5,
+      "n_objects": 24000,
+      "prep_time_sec": 0.1417278000008082,
+      "epoch_time_sec": 17.1432122000042,
+      "peak_ram_bytes": 677064704
+    },
+    {
+      "fraction": 1.0,
+      "n_objects": 48000,
+      "prep_time_sec": 0.20445330000075046,
+      "epoch_time_sec": 35.22736199999781,
+      "peak_ram_bytes": 735109120
+    }
+  ],
+  "environment": {
+    "torch": "2.15.0+cpu",
+    "cpu_count": 20
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "best_params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "dropout": 0.0,
+    "fc_hidden": 256,
+    "num_fc_layers": 0,
+    "batch_size": 32,
+    "lr": 0.0011662622885340614,
+    "weight_decay": 3.460152822614467e-05
+  },
+  "seeds": [
+    64,
+    128,
+    2048
+  ],
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true,
+    "n_train": 48000,
+    "n_val": 12000,
+    "n_test": 10000
+  },
+  "num_epochs": 30,
+  "patience": 5,
+  "prep_time_sec": 0.7004896999999914,
+  "per_seed": [
+    {
+      "seed": 64,
+      "best_val_loss": 0.25567139467348654,
+      "epoch_best_loss": 13,
+      "f1_at_best_loss": 0.9136653620555171,
+      "best_val_f1": 0.9136653620555171,
+      "epoch_best_f1": 13,
+      "val_loss_at_best_f1": 0.25567139467348654,
+      "n_epochs_run": 18,
+      "train_time_sec": 732.7578946000001,
+      "peak_ram_bytes": 813490176,
+      "test_acc": 0.9031,
+      "test_f1": 0.9027832432292175
+    },
+    {
+      "seed": 128,
+      "best_val_loss": 0.2614043729503949,
+      "epoch_best_loss": 13,
+      "f1_at_best_loss": 0.9082844855835301,
+      "best_val_f1": 0.9114683589783876,
+      "epoch_best_f1": 12,
+      "val_loss_at_best_f1": 0.26338487793008486,
+      "n_epochs_run": 18,
+      "train_time_sec": 770.2366941,
+      "peak_ram_bytes": 824967168,
+      "test_acc": 0.8992,
+      "test_f1": 0.899697284637033
+    },
+    {
+      "seed": 2048,
+      "best_val_loss": 0.2524295310030381,
+      "epoch_best_loss": 10,
+      "f1_at_best_loss": 0.9125713475068784,
+      "best_val_f1": 0.9125713475068784,
+      "epoch_best_f1": 10,
+      "val_loss_at_best_f1": 0.2524295310030381,
+      "n_epochs_run": 15,
+      "train_time_sec": 734.5965492999999,
+      "peak_ram_bytes": 809803776,
+      "test_acc": 0.9061,
+      "test_f1": 0.9055624458183381
+    }
+  ],
+  "aggregate": {
+    "best_val_loss": {
+      "mean": 0.2565017662089732,
+      "std": 0.004544676518765523
+    },
+    "best_val_f1": {
+      "mean": 0.912568356180261,
+      "std": 0.001098504593188058
+    },
+    "test_acc": {
+      "mean": 0.9028,
+      "std": 0.0034597687784012478
+    },
+    "test_f1": {
+      "mean": 0.9026809912281962,
+      "std": 0.0029339172661233437
+    },
+    "train_time_sec": {
+      "mean": 745.8637126666666,
+      "std": 21.12763192453587
+    },
+    "peak_ram_bytes": {
+      "mean": 816087040.0,
+      "std": 7908216.689765652
+    }
+  },
+  "best_seed": 64,
+  "final_test_metrics": {
+    "test_acc": 0.9031,
+    "test_f1": 0.9027832432292175
+  },
+  "environment": {
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "cpu_count": 20,
+    "ram_total_bytes": 16855519232,
+    "device": "cpu"
+  }
+}

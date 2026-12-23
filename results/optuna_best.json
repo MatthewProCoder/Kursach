@@ -1,0 +1,20 @@
+{
+  "best_params": {
+    "hidden_size": 256,
+    "num_layers": 3,
+    "dropout": 0.2,
+    "fc_hidden": 256,
+    "num_fc_layers": 0,
+    "batch_size": 32,
+    "lr": 0.0008288609605257764,
+    "weight_decay": 2.4343861834758524e-05
+  },
+  "best_value": 0.25572047237306833,
+  "best_user_attrs": {
+    "best_epoch": 15,
+    "best_f1": 0.9131490151329567,
+    "f1_at_best_loss": 0.9129065203014392,
+    "n_epochs_run": 20
+  },
+  "n_trials": 30
+}

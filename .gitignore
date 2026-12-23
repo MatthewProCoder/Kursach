@@ -1,0 +1,23 @@
+# Данные (скачиваются prepare_data.py)
+data/raw/
+
+# Массивы предсказаний (восстанавливаются прогоном)
+*.npy
+
+# Базы SQLite Optuna
+*.db
+
+# Веса моделей: коммитим только итоговую
+*.pth
+!results/final/final_model.pth
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# ОС
+.DS_Store
+Thumbs.db
